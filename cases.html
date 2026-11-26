@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>実例｜Ctrl+Shift｜実際に作った仕組みを架空データで再現</title>
+<meta name="description" content="毎月の事務が「確認するだけ」になる、6つの実例。実際に作った仕組みを、架空のデータで再現しています。">
+<link rel="canonical" href="https://ctrlshift-jp.github.io/cases.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ctrl+Shift">
+<meta property="og:title" content="実例｜Ctrl+Shift｜実際に作った仕組みを架空データで再現">
+<meta property="og:description" content="毎月の事務が「確認するだけ」になる、6つの実例。実際に作った仕組みを、架空のデータで再現しています。">
+<meta property="og:url" content="https://ctrlshift-jp.github.io/cases.html">
+<meta property="og:image" content="https://ctrlshift-jp.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- Search Console の所有権確認タグ（取得後ここに貼る）: <meta name="google-site-verification" content="..."> -->
+<script>document.documentElement.className+=' js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="hd">
+  <a class="brand" href="index.html">Ctrl+Shift<small>森 美知子</small></a>
+  <nav class="gn">
+    <a href="service.html">サービス</a>
+    <a href="cases.html" aria-current="page">実例</a>
+    <a href="about.html">森について</a>
+    <a href="faq.html">よくある質問</a>
+    <a class="btn-mini" href="https://mori-soudan.pages.dev/apply.html">無料相談</a>
+  </nav>
+</div></header>
+
+<section class="pagehead"><div class="wrap">
+  <h1>実例</h1>
+  <p>実際に作った仕組みを、架空のデータで再現しています。会社名や作業名は、特定できない形にしています。</p>
+</div></section>
+<section class="blk" style="padding:64px 0"><div class="wrap">
+  <span class="kicker">実例 1</span>
+  <h2 class="ttl" style="margin-bottom:16px">面談の日程調整が、応募者の一覧表の中で終わる</h2>
+  <svg class="flow" viewBox="0 0 380 76" role="img" aria-label="応募者一覧が、仕組みを通って「予定が確定」になるイメージ">
+<rect x="2" y="14" width="112" height="48" rx="6" fill="#F5F8FB" stroke="#DCE5EE"/>
+<text x="58" y="43" text-anchor="middle" font-size="14" fill="#4A5D6E">応募者一覧</text>
+<path d="M118 38H146M140 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<circle cx="172" cy="38" r="22" fill="#0D2B55"/>
+<text x="172" y="43" text-anchor="middle" font-size="12" fill="#fff">仕組み</text>
+<path d="M198 38H226M220 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<rect x="236" y="14" width="124" height="48" rx="6" fill="#fff" stroke="#C89B3C" stroke-width="2"/>
+<text x="298" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#0D2B55">予定が確定</text>
+<circle cx="364" cy="14" r="10" fill="#C89B3C"/>
+<path d="M359 14l4 4 7-8" fill="none" stroke="#0D2B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  <ul class="rows">
+    <li><div class="k">いまは</div><div class="v">転職サイトの情報を手で転記し、担当者の空きを確認し、Chatworkで確認してから予定を入れ、メールと連絡を手作業で行う。</div></li>
+    <li><div class="k">これから</div><div class="v">一覧表のメニューから、調整依頼メール、担当者の提案、Chatworkでの確認、カレンダー登録、確定メールまで進められる。</div></li>
+    <li><div class="k">経営者がやること</div><div class="v"><strong style="color:var(--navy)">自分のカレンダーで、面談の予定を確かめる</strong></div></li>
+  </ul>
+</div></section>
+<section class="blk soft" style="padding:64px 0"><div class="wrap">
+  <span class="kicker">実例 2</span>
+  <h2 class="ttl" style="margin-bottom:16px">月次の営業利益が、決まった日にメールで届く</h2>
+  <svg class="flow" viewBox="0 0 380 76" role="img" aria-label="データを置くが、仕組みを通って「利益メール」になるイメージ">
+<rect x="2" y="14" width="112" height="48" rx="6" fill="#F5F8FB" stroke="#DCE5EE"/>
+<text x="58" y="43" text-anchor="middle" font-size="14" fill="#4A5D6E">データを置く</text>
+<path d="M118 38H146M140 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<circle cx="172" cy="38" r="22" fill="#0D2B55"/>
+<text x="172" y="43" text-anchor="middle" font-size="12" fill="#fff">仕組み</text>
+<path d="M198 38H226M220 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<rect x="236" y="14" width="124" height="48" rx="6" fill="#fff" stroke="#C89B3C" stroke-width="2"/>
+<text x="298" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#0D2B55">利益メール</text>
+<circle cx="364" cy="14" r="10" fill="#C89B3C"/>
+<path d="M359 14l4 4 7-8" fill="none" stroke="#0D2B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  <ul class="rows">
+    <li><div class="k">いまは</div><div class="v">予約・売上の管理画面、カード・銀行の明細、給与情報を個別に確認し、手で集計表を作って利益を計算する。</div></li>
+    <li><div class="k">これから</div><div class="v">決まったフォルダにデータを入れておくと、集計と計算が自動で行われ、結果がメールで届く。</div></li>
+    <li><div class="k">経営者がやること</div><div class="v"><strong style="color:var(--navy)">届いたメールで、営業利益を見る</strong></div></li>
+  </ul>
+</div></section>
+<section class="blk" style="padding:64px 0"><div class="wrap">
+  <span class="kicker">実例 3</span>
+  <h2 class="ttl" style="margin-bottom:16px">毎月の管理表づくりが、月初に自動で済む</h2>
+  <svg class="flow" viewBox="0 0 380 76" role="img" aria-label="毎月1日が、仕組みを通って「新しい管理表」になるイメージ">
+<rect x="2" y="14" width="112" height="48" rx="6" fill="#F5F8FB" stroke="#DCE5EE"/>
+<text x="58" y="43" text-anchor="middle" font-size="14" fill="#4A5D6E">毎月1日</text>
+<path d="M118 38H146M140 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<circle cx="172" cy="38" r="22" fill="#0D2B55"/>
+<text x="172" y="43" text-anchor="middle" font-size="12" fill="#fff">仕組み</text>
+<path d="M198 38H226M220 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<rect x="236" y="14" width="124" height="48" rx="6" fill="#fff" stroke="#C89B3C" stroke-width="2"/>
+<text x="298" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#0D2B55">新しい管理表</text>
+<circle cx="364" cy="14" r="10" fill="#C89B3C"/>
+<path d="M359 14l4 4 7-8" fill="none" stroke="#0D2B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  <ul class="rows">
+    <li><div class="k">いまは</div><div class="v">原本の複製、名前の変更、前月分の移動、日付や集計期間の書き換えを手作業で行う。直し忘れや置き忘れが起きやすい。</div></li>
+    <li><div class="k">これから</div><div class="v">毎月1日の朝に、複製・改名・前月分の移動・日付と期間の更新までが自動で終わっている。</div></li>
+    <li><div class="k">経営者がやること</div><div class="v"><strong style="color:var(--navy)">今月の管理表への入力を、始める</strong></div></li>
+  </ul>
+</div></section>
+<section class="blk soft" style="padding:64px 0"><div class="wrap">
+  <span class="kicker">実例 4</span>
+  <h2 class="ttl" style="margin-bottom:16px">メールで届く月報から、計算表が自動でできる</h2>
+  <svg class="flow" viewBox="0 0 380 76" role="img" aria-label="月報が、仕組みを通って「計算表」になるイメージ">
+<rect x="2" y="14" width="112" height="48" rx="6" fill="#F5F8FB" stroke="#DCE5EE"/>
+<text x="58" y="43" text-anchor="middle" font-size="14" fill="#4A5D6E">月報</text>
+<path d="M118 38H146M140 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<circle cx="172" cy="38" r="22" fill="#0D2B55"/>
+<text x="172" y="43" text-anchor="middle" font-size="12" fill="#fff">仕組み</text>
+<path d="M198 38H226M220 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<rect x="236" y="14" width="124" height="48" rx="6" fill="#fff" stroke="#C89B3C" stroke-width="2"/>
+<text x="298" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#0D2B55">計算表</text>
+<circle cx="364" cy="14" r="10" fill="#C89B3C"/>
+<path d="M359 14l4 4 7-8" fill="none" stroke="#0D2B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  <ul class="rows">
+    <li><div class="k">いまは</div><div class="v">月報の数字を手で写し、会社ごとに並べ替え、ルールに従って報酬を計算し、合計を照合する。</div></li>
+    <li><div class="k">これから</div><div class="v">読み取り、整理、計算、検算が自動で行われ、完了メールが届く。検算が合わないときは表を作らずに止まり、エラーを知らせる。</div></li>
+    <li><div class="k">経営者がやること</div><div class="v"><strong style="color:var(--navy)">完了メールの内容を確かめる</strong></div></li>
+  </ul>
+</div></section>
+<section class="blk" style="padding:64px 0"><div class="wrap">
+  <span class="kicker">実例 5</span>
+  <h2 class="ttl" style="margin-bottom:16px">重複した会社が、自動でグレーになる</h2>
+  <svg class="flow" viewBox="0 0 380 76" role="img" aria-label="営業リストが、仕組みを通って「重複はグレー」になるイメージ">
+<rect x="2" y="14" width="112" height="48" rx="6" fill="#F5F8FB" stroke="#DCE5EE"/>
+<text x="58" y="43" text-anchor="middle" font-size="14" fill="#4A5D6E">営業リスト</text>
+<path d="M118 38H146M140 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<circle cx="172" cy="38" r="22" fill="#0D2B55"/>
+<text x="172" y="43" text-anchor="middle" font-size="12" fill="#fff">仕組み</text>
+<path d="M198 38H226M220 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<rect x="236" y="14" width="124" height="48" rx="6" fill="#fff" stroke="#C89B3C" stroke-width="2"/>
+<text x="298" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#0D2B55">重複はグレー</text>
+<circle cx="364" cy="14" r="10" fill="#C89B3C"/>
+<path d="M359 14l4 4 7-8" fill="none" stroke="#0D2B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  <ul class="rows">
+    <li><div class="k">いまは</div><div class="v">営業リストの会社名を、取引先やNGリストと手で照らし合わせる。表記のわずかな違いを見落としながら、色付けや削除を繰り返す。</div></li>
+    <li><div class="k">これから</div><div class="v">編集時と1時間ごとに自動で照合し、「株式会社」の位置や全角・半角の違いを吸収して重複をグレーにする。社名だけが同じものは参考として別に残す。</div></li>
+    <li><div class="k">経営者がやること</div><div class="v"><strong style="color:var(--navy)">グレーでない行だけを見て、営業を進める</strong></div></li>
+  </ul>
+</div></section>
+<section class="blk soft" style="padding:64px 0"><div class="wrap">
+  <span class="kicker">実例 6</span>
+  <h2 class="ttl" style="margin-bottom:16px">日報から、決まった書式の書類ができあがる</h2>
+  <svg class="flow" viewBox="0 0 380 76" role="img" aria-label="日報が、仕組みを通って「会社ごとの書類」になるイメージ">
+<rect x="2" y="14" width="112" height="48" rx="6" fill="#F5F8FB" stroke="#DCE5EE"/>
+<text x="58" y="43" text-anchor="middle" font-size="14" fill="#4A5D6E">日報</text>
+<path d="M118 38H146M140 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<circle cx="172" cy="38" r="22" fill="#0D2B55"/>
+<text x="172" y="43" text-anchor="middle" font-size="12" fill="#fff">仕組み</text>
+<path d="M198 38H226M220 32l8 6-8 6" fill="none" stroke="#C89B3C" stroke-width="2" stroke-linecap="round"/>
+<rect x="236" y="14" width="124" height="48" rx="6" fill="#fff" stroke="#C89B3C" stroke-width="2"/>
+<text x="298" y="43" text-anchor="middle" font-size="14" font-weight="700" fill="#0D2B55">会社ごとの書類</text>
+<circle cx="364" cy="14" r="10" fill="#C89B3C"/>
+<path d="M359 14l4 4 7-8" fill="none" stroke="#0D2B55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+  <ul class="rows">
+    <li><div class="k">いまは</div><div class="v">締め日のあとに、フォームの回答を開き、会社ごとに行を拾い、表記を整え、1社1枚にまとめ直す。</div></li>
+    <li><div class="k">これから</div><div class="v">締め日の翌日に、会社ごとの書類が自動で作られ、フォルダに保存される。過去の傾向と違う締め日で入力されたときは、メールで知らせる。</div></li>
+    <li><div class="k">経営者がやること</div><div class="v"><strong style="color:var(--navy)">できあがった書類を確認する</strong></div></li>
+  </ul>
+</div></section>
+
+<section class="blk"><div class="wrap">
+  <span class="kicker">想定ケース</span>
+  <h2 class="ttl">ほかに、こんな毎月の仕事も対象になります</h2>
+  <ul class="rows">
+    <li><div class="k">請求書</div><div class="v">取引先ごとの作成と金額の見直しを、できあがったものの最終確認だけに。</div></li>
+    <li><div class="k">勤怠</div><div class="v">月末の集計とズレ探しを、差だけが届いて質問に答えるだけに。</div></li>
+    <li><div class="k">採用</div><div class="v">応募者の取り込みと面接日程の調整を、選考に進めるかを決めるだけに。</div></li>
+  </ul>
+  <p class="note" style="margin-top:24px">※ ここは想定ケースです。実際の内容は、会社ごとに専用の形にします。</p>
+</div></section>
+<div class="band"><div class="wrap">
+  <p>あなたの会社の毎月の仕事は、どれに近いですか<small>30分で、最初に手放す仕事を3つ決めます。</small></p>
+  <a class="btn" href="https://mori-soudan.pages.dev/apply.html">30分の無料相談に申し込む</a>
+</div></div>
+<footer class="site"><div class="wrap">
+  <div class="ft">
+    <div>
+      <span class="tl">Ctrl+Shift</span>
+      人を増やさず、社長の事務を「最終確認」だけに。
+      <p class="op">運営：Ctrl+Shift（代表：森 美知子）<br>対応地域：オンラインで全国</p>
+    </div>
+    <div class="fl">
+      <a href="service.html">サービス</a><a href="cases.html">実例</a><a href="about.html">森について</a><a href="faq.html">よくある質問</a><a href="https://mori-soudan.pages.dev/apply.html">ご相談（申込ページ）</a><br>
+      <a href="https://www.facebook.com/profile.php?id=61574036309424" target="_blank" rel="noopener">Facebook</a><a href="https://www.linkedin.com/in/%E7%BE%8E%E7%9F%A5%E5%AD%90-%E6%A3%AE-3235b438a/" target="_blank" rel="noopener">LinkedIn</a><a href="https://mori-soudan.pages.dev/privacy.html">プライバシーポリシー</a>
+    </div>
+  </div>
+  <p>© 2025–2026 森 美知子　All rights reserved.</p>
+</div></footer>
+<script src="site.js" defer></script>
+</body>
+</html>
